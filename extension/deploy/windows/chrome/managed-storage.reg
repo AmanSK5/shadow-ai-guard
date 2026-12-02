@@ -10,4 +10,4 @@ Windows Registry Editor Version 5.00
 "deviceIdentifier"="%COMPUTERNAME%"
 "pasteGuardMode"="warn"
 "allowedDomains"="[\"example.com\"]"
-"classificationMarkings"="[\"Client Confidential\", \"Internal Confidential\", \"Internal Use Only\", \"Strictly Confidential\", \"Commercial in Confidence\"]"
+"classificationMarkings"="[\"Client Confidential\", \"Internal Confidential\", \"Confidential Internal\", \"Internal Use Only\", \"Strictly Confidential\", \"Commercial in Confidence\"]"

@@ -60,6 +60,7 @@ $PasteGuardMode = 'warn'
 $ClassificationMarkings = @(
     'Client Confidential'
     'Internal Confidential'
+    'Confidential Internal'
     'Internal Use Only'
     'Strictly Confidential'
     'Commercial in Confidence'
