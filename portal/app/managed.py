@@ -172,6 +172,7 @@ def _refuse_unembeddable(pairs):
 DEFAULT_MARKINGS = (
     "Client Confidential",
     "Internal Confidential",
+    "Confidential Internal",
     "Internal Use Only",
     "Strictly Confidential",
     "Commercial in Confidence",
@@ -318,6 +319,7 @@ _PS_SHARED_ANCHORS = (
     """$ClassificationMarkings = @(
     'Client Confidential'
     'Internal Confidential'
+    'Confidential Internal'
     'Internal Use Only'
     'Strictly Confidential'
     'Commercial in Confidence'

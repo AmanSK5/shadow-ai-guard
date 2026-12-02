@@ -74,6 +74,7 @@
                 <array>
                     <string>Client Confidential</string>
                     <string>Internal Confidential</string>
+                    <string>Confidential Internal</string>
                     <string>Internal Use Only</string>
                     <string>Strictly Confidential</string>
                     <string>Commercial in Confidence</string>

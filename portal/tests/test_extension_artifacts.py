@@ -7,7 +7,7 @@
 The paste guard is the extension, and its settings (mode, markings) are
 central Settings baked into every generated artifact - so the properties
 under test are: the settings actually land in the files; absent settings
-fall back to the documented defaults (warn, the five markings); an
+fall back to the documented defaults (warn, the six markings); an
 explicitly saved empty markings list is honoured as a choice; Firefox
 artifacts are gated on the gecko id and the SIGNED .xpi URL because
 without them the policy is a no-op; and nothing that could escape its
@@ -165,3 +165,19 @@ def test_an_empty_domain_list_bakes_an_empty_array_not_the_placeholder(receiver)
     win = _body("firefox-windows")
     assert "$AllowedDomains = @()" in win
     assert "@('example.com')" not in win
+
+
+def test_the_default_markings_are_the_extensions_own():
+    """A policy's list REPLACES the extension's built-in one, so a default
+    that is one phrase short switches that phrase off on every machine
+    that takes the file. It was: "confidential internal" went missing."""
+    import re
+    src = (Path(__file__).parent.parent / "extension-src" / "guard.js").read_text()
+    block = src[src.index("const FALLBACK_MARKINGS = ["):]
+    block = block[:block.index("];")]
+    assert [m.lower() for m in managed.DEFAULT_MARKINGS] == re.findall(r'"([^"]+)"', block)
+
+
+def test_the_windows_scripts_carry_the_same_default_list():
+    for script in ("extension-windows.ps1", "firefox-windows.ps1"):
+        assert managed._PS_SHARED_ANCHORS[2] in (SCRIPTS / script).read_text()
