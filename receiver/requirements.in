@@ -1,6 +1,6 @@
 fastapi==0.165.*
-uvicorn[standard]==0.54.*
-httpx==0.28.*
+uvicorn[standard]==0.55.*
+httpx==0.29.*
 prometheus-client==0.26.*
 pydantic==2.*
 tzdata
