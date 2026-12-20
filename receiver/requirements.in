@@ -1,4 +1,4 @@
-fastapi==0.166.*
+fastapi==0.168.*
 uvicorn[standard]==0.56.*
 httpx==0.29.*
 prometheus-client==0.26.*
