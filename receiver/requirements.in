@@ -1,5 +1,5 @@
 fastapi==0.166.*
-uvicorn[standard]==0.56.*
+uvicorn[standard]==0.58.*
 httpx==0.29.*
 prometheus-client==0.26.*
 pydantic==2.*
