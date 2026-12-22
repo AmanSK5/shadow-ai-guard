@@ -1,7 +1,7 @@
-fastapi==0.166.*
-uvicorn[standard]==0.56.*
+fastapi==0.168.*
+uvicorn[standard]==0.58.*
 httpx==0.29.*
-prometheus-client==0.26.*
+prometheus-client==0.27.*
 pydantic==2.*
 tzdata
 jsonschema==4.26.*
